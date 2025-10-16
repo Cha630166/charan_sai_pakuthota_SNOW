@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_1847675_training_deliveries" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="deliveries - Default view" name="x_1847675_training_deliveries" related_list="NULL" sys_domain="global" view="Default view">afc1405e9360f2109c59bc2efaba10ac</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_1847675_training_m2m_x_1847675_tr_x_1847675_tr.x_1847675_training_deliveries</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-14 13:26:45</sys_created_on>
+            <sys_id>e7c1405e9360f2109c59bc2efaba10ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-14 13:26:45</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="deliveries - Default view" name="x_1847675_training_deliveries" related_list="NULL" sys_domain="global" view="Default view">afc1405e9360f2109c59bc2efaba10ac</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>REL:b9edf0ca0a0a0b010035de2d6b579a03</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-14 13:26:45</sys_created_on>
+            <sys_id>ebc1405e9360f2109c59bc2efaba10ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-14 13:26:45</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>deliveries - Default view</calculated_name>
+            <filter/>
+            <name>x_1847675_training_deliveries</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-14 13:26:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>afc1405e9360f2109c59bc2efaba10ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>deliveries - Default view</sys_name>
+            <sys_package display_value="Training" source="x_1847675_training">50cc47c6936cb2109c59bc2efaba101f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Training">50cc47c6936cb2109c59bc2efaba101f</sys_scope>
+            <sys_update_name>sys_ui_related_x_1847675_training_deliveries_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-14 13:26:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

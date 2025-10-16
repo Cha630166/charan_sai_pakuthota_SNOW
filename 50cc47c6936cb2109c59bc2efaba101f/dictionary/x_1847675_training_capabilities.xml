@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="298d870a936cb2109c59bc2efaba105f" label="capabilities" max_length="40" name="x_1847675_training_capabilities" type="collection">
+        <element choice="1" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Full stack" sequence="1" value="full_stack"/>
+                <element inactive_on_update="false" label="cots" sequence="0" value="cots"/>
+                <element inactive_on_update="false" label="Full-Stack" sequence="0" value="Full-Stack"/>
+            </choice>
+        </element>
+        <element label="name" max_length="40" name="name" type="string"/>
+    </element>
+</database>

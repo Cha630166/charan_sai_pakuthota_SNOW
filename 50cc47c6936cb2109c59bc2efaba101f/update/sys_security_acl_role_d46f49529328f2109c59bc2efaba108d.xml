@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 19:07:31</sys_created_on>
+        <sys_id>d46f49529328f2109c59bc2efaba108d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.trigger_designer</sys_name>
+        <sys_package display_value="Training" source="x_1847675_training">50cc47c6936cb2109c59bc2efaba101f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">50cc47c6936cb2109c59bc2efaba101f</sys_scope>
+        <sys_security_acl display_value="x_1847675_training_capabilities">915fc5529328f2109c59bc2efaba10f6</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_d46f49529328f2109c59bc2efaba108d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 19:07:31</sys_updated_on>
+        <sys_user_role display_value="trigger_designer" name="trigger_designer">c03c782d373002108f252add84924b5f</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
