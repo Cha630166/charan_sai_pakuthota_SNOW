@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="59b004da9360f2109c59bc2efaba1091" label="x_1847675_training_m2m_Students_deliveries" max_length="40" name="x_1847675_training_m2m_x_1847675_tr_x_1847675_tr" type="collection">
+        <element attributes="encode_utf8=false" label="Students" max_length="32" name="x_1847675_training_students" reference="x_1847675_training_students" type="reference"/>
+        <element attributes="encode_utf8=false" label="deliveries" max_length="32" name="x_1847675_training_deliveries" reference="x_1847675_training_deliveries" type="reference"/>
+        <index name="index">
+            <element name="x_1847675_training_deliveries"/>
+        </index>
+        <index name="index2">
+            <element name="x_1847675_training_students"/>
+        </index>
+    </element>
+</database>
